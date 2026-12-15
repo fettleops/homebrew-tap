@@ -2,7 +2,7 @@ class Fettle < Formula
   desc "Agentless configuration management with its own typed, total language"
   homepage "https://fettleops.sh"
   license "ISC"
-  version "0.0.5"
+  version "0.0.6"
 
   # macOS arm64 only: the executable links nothing but the system libraries, so it needs no
   # runtime or data files of its own.
@@ -10,7 +10,7 @@ class Fettle < Formula
   depends_on :macos
 
   url "https://github.com/fettleops/fettle/releases/download/v#{version}/fettle-#{version}-darwin-arm64.tar.gz"
-  sha256 "2db57a13fe0defc2d13e910729ac4410f37e4ae37fda73f9c390d1b01a640568"
+  sha256 "d85855d51f92f0f69161f84593b7601a26f3f4ec756b3eba988c93e725de4a3b"
 
   def install
     # The tarball holds fettle-<version>/fettle; brew unpacks into that directory.
