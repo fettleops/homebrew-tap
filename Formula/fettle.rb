@@ -1,6 +1,7 @@
 class Fettle < Formula
   desc "Agentless configuration management with its own typed, total language"
   homepage "https://fettleops.sh"
+  license "ISC"
   version "0.0.5"
 
   # macOS arm64 only: the executable links nothing but the system libraries, so it needs no
